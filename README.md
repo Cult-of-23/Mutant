@@ -2,7 +2,12 @@
 
 Four-knob wavetable instrument with a saturated octave-down voice, precise sample boundaries, random modulation and feedback effects.
 
-## Current public playtest: 0.3.1
+## MUTANTALIST 0.4.0 — separate Windows listening preview
+
+[Public 0.4.0 prerelease](https://github.com/Cult-of-23/Mutant/releases/tag/v0.4.0) is the sample-slicing successor to MUTANT. Includes custom WAV import and up to 32 adjustable slices, dry cut export, delay/feedback and granular textures, round bass and twelve example studies. Windows x64 standalone only; 0.3.1 remains available below as its own release. Project owner confirmed redistribution permission for this executable's embedded recordings; original WAVs are not included separately. See release credits. Technical checks and one independent reviewer accepted the private listening candidate; physical MIDI/clock and further review remain outstanding.
+
+
+## MUTANT 0.3.1 — standalone, HTML and VST3
 
 [All release downloads and checksums](https://github.com/Cult-of-23/Mutant/releases/tag/v0.3.1)
 
