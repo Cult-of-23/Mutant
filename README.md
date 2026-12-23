@@ -1,4 +1,21 @@
-# Mutant 0.3.0
+# MUTANT — Esoteric Devices by Cult of 23
+
+Four-knob wavetable instrument with a saturated octave-down voice, precise sample boundaries, random modulation and feedback effects.
+
+## Current public playtest: 0.3.1
+
+[All release downloads and checksums](https://github.com/Cult-of-23/Mutant/releases/tag/v0.3.1)
+
+- [Offline HTML](https://github.com/Cult-of-23/Mutant/releases/download/v0.3.1/Mutant-0.3.1.html): save locally, open in Chrome or Edge, and press Start.
+- [Windows x64 standalone + launcher](https://github.com/Cult-of-23/Mutant/releases/download/v0.3.1/Mutant-0.3.1-Windows-x64.zip): extract the ZIP, then use Launch-Mutant.cmd alongside the EXE. The launcher checks the EXE hash; it does not bypass Windows security.
+- [Windows x64 VST3](https://github.com/Cult-of-23/Mutant/releases/download/v0.3.1/Mutant-0.3.1-VST3-Windows-x64.zip): extract and copy the complete Mutant.vst3 bundle to the VST3 folder, then rescan in the DAW.
+
+Version 0.3.1 retains all four manual knobs. Sample Select and Speed have Off, Random and Smooth Random modulation; Head and Tail remain manual. The 32-wave bank, saturated Sub -1, feedback effects and external sync are retained. The candidate passed the project's automated Windows/browser/VST3 and package tests; independent review, commercial DAW playback and physical clock tests remain unverified.
+
+Noncommercial, share-alike adaptation of Ross Fish / Moffenzeef Modular designs (CC BY-NC-SA). Version-specific credits and Steinberg VST3 notice are included in the release. No commercial permission or endorsement is implied.
+
+## Previous playtest: 0.3.0
+
 
 **Esoteric Instruments** · Four-knob wavetable instrument · Public playtest
 
